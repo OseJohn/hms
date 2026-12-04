@@ -1,0 +1,55 @@
+
+# ==========================================
+# GRACECARE HMS - ROOT GITIGNORE
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs
+*.log
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# JavaScript / Next.js
+node_modules/
+.next/
+out/
+coverage/
+.vercel/
+
+# Rust
+target/
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Database files, dumps and backups
+*.dump
+*.backup
+*.sql.gz
+*.sqlite
+*.sqlite3
+
+# Local uploads and potentially sensitive data
+uploads/
+storage/private/
