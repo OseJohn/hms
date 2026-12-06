@@ -1,59 +1,94 @@
-
 @import "tailwindcss";
 
+/* Light theme: default design tokens */
 :root {
-  /* Brand colours */
-  --color-brand-navy: #123B52;
-  --color-brand-teal: #087E83;
-  --color-brand-highlight: #19A7A1;
+  color-scheme: light;
+
+  /* Brand */
+  --gc-brand-navy: #123B52;
+  --gc-brand-teal: #087E83;
+  --gc-brand-highlight: #19A7A1;
 
   /* Backgrounds */
-  --color-background: #F1F5F7;
-  --color-surface: #FFFFFF;
-  --color-surface-secondary: #E8EFF2;
+  --gc-background: #F1F5F7;
+  --gc-surface: #FFFFFF;
+  --gc-surface-secondary: #E8EFF2;
 
   /* Text */
-  --color-text-primary: #203746;
-  --color-text-secondary: #526572;
-  --color-text-muted: #64748B;
+  --gc-text-primary: #203746;
+  --gc-text-secondary: #526572;
+  --gc-text-muted: #64748B;
 
   /* Borders */
-  --color-border: #DCE5E9;
+  --gc-border: #DCE5E9;
 
   /* Status */
-  --color-success: #16845B;
-  --color-warning: #B7791F;
-  --color-danger: #C43D4B;
-  --color-info: #2878B5;
+  --gc-success: #16845B;
+  --gc-warning: #B7791F;
+  --gc-danger: #C43D4B;
+  --gc-info: #2878B5;
 
   /* Typography */
-  --font-primary: Arial, Helvetica, sans-serif;
+  --gc-font-primary: Arial, Helvetica, sans-serif;
 
   /* Layout */
-  --container-width: 1200px;
-  --page-padding: 24px;
+  --gc-container-width: 1200px;
+  --gc-page-padding: 24px;
 
   /* Radius */
-  --radius-control: 6px;
-  --radius-button: 8px;
-  --radius-card: 12px;
-  --radius-panel: 16px;
+  --gc-radius-control: 6px;
+  --gc-radius-button: 8px;
+  --gc-radius-card: 12px;
+  --gc-radius-panel: 16px;
 }
 
+/* Dark theme */
+.dark {
+  color-scheme: dark;
+  --gc-accent-text: #54C8C0;
+
+  --gc-background: #101D27;
+  --gc-surface: #1B2B37;
+  --gc-surface-secondary: #243743;
+
+  --gc-text-primary: #E6F0F3;
+  --gc-text-secondary: #B0C0C9;
+  --gc-text-muted: #9AADB8;
+
+  --gc-border: #354954;
+
+  --gc-success: #42B883;
+  --gc-warning: #E5B454;
+  --gc-danger: #F07883;
+  --gc-info: #69AEE5;
+}
+
+/* Tailwind CSS theme mappings */
 @theme inline {
-  --color-brand-navy: var(--color-brand-navy);
-  --color-brand-teal: var(--color-brand-teal);
-  --color-brand-highlight: var(--color-brand-highlight);
+  --color-accent-text: var(--gc-accent-text);
+  --color-brand-navy: var(--gc-brand-navy);
+  --color-brand-teal: var(--gc-brand-teal);
+  --color-brand-highlight: var(--gc-brand-highlight);
 
-  --color-background: var(--color-background);
-  --color-surface: var(--color-surface);
-  --color-surface-secondary: var(--color-surface-secondary);
+  --color-background: var(--gc-background);
+  --color-surface: var(--gc-surface);
+  --color-surface-secondary: var(--gc-surface-secondary);
 
-  --color-foreground: var(--color-text-primary);
-  --color-muted: var(--color-text-secondary);
-  --color-border: var(--color-border);
+  --color-foreground: var(--gc-text-primary);
+  --color-muted: var(--gc-text-secondary);
+  --color-border: var(--gc-border);
 
-  --font-sans: var(--font-primary);
+  --color-success: var(--gc-success);
+  --color-warning: var(--gc-warning);
+  --color-danger: var(--gc-danger);
+  --color-info: var(--gc-info);
+
+  --font-sans: var(--gc-font-primary);
+
+  --radius-control: var(--gc-radius-control);
+  --radius-button: var(--gc-radius-button);
+  --radius-card: var(--gc-radius-card);
+  --radius-panel: var(--gc-radius-panel);
 }
 
 * {
@@ -67,11 +102,15 @@ html {
 
 body {
   margin: 0;
-  background: var(--color-background);
-  color: var(--color-text-primary);
-  font-family: var(--font-primary);
+  background: var(--gc-background);
+  color: var(--gc-text-primary);
+  font-family: var(--gc-font-primary);
   -webkit-font-smoothing: antialiased;
+  transition: background-color 200ms ease, color 200ms ease;
 }
+
+/* Keep brand backgrounds consistent while adapting brand-coloured text */
+
 
 button,
 input,
@@ -99,14 +138,14 @@ img {
 }
 
 ::selection {
-  background: var(--color-brand-teal);
+  background: var(--gc-brand-teal);
   color: #FFFFFF;
 }
 
 .container {
   width: min(
     calc(100% - 48px),
-    var(--container-width)
+    var(--gc-container-width)
   );
   margin-inline: auto;
 }
@@ -117,13 +156,14 @@ img {
 
 @media (max-width: 768px) {
   :root {
-    --page-padding: 18px;
+    --gc-page-padding: 18px;
+    --gc-accent-text: #087E83;
   }
 
   .container {
     width: min(
       calc(100% - 36px),
-      var(--container-width)
+      var(--gc-container-width)
     );
   }
 

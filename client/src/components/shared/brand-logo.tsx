@@ -10,9 +10,9 @@ export function BrandLogo({ light = false }: BrandLogoProps) {
     <Link
       href="/"
       aria-label="GraceCare Specialist Hospital home"
-      className="inline-flex items-center gap-3"
+      className="inline-flex items-center gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-teal"
     >
-      <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-teal text-white">
+      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-teal text-white">
         <svg
           viewBox="0 0 40 40"
           fill="none"
@@ -29,7 +29,7 @@ export function BrandLogo({ light = false }: BrandLogoProps) {
       <span className="flex flex-col">
         <span
           className={`text-lg font-bold leading-tight tracking-tight ${
-            light ? "text-white" : "text-brand-navy"
+            light ? "text-white" : "text-foreground"
           }`}
         >
           GraceCare

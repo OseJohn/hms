@@ -10,9 +10,12 @@ const navigationLinks = [
   { label: "Contact", href: "/#contact" },
 ];
 
+const focusStyles =
+  "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-teal";
+
 export function Navbar() {
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-white/95 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-border bg-surface/95 backdrop-blur-md">
       <div className="container flex h-20 items-center justify-between">
         <BrandLogo />
 
@@ -25,7 +28,7 @@ export function Navbar() {
             <Link
               key={link.label}
               href={link.href}
-              className="text-sm font-medium text-muted transition-colors hover:text-brand-teal"
+              className={`text-sm font-medium text-muted transition-colors hover:text-brand-teal ${focusStyles}`}
             >
               {link.label}
             </Link>
@@ -36,14 +39,14 @@ export function Navbar() {
         <div className="hidden items-center gap-6 md:flex">
           <Link
             href="/patient"
-            className="text-sm font-semibold text-brand-navy transition-colors hover:text-brand-teal"
+            className={`text-sm font-semibold text-foreground transition-colors hover:text-brand-teal ${focusStyles}`}
           >
             Patient Portal
           </Link>
 
           <Link
             href="/#appointment"
-            className="rounded-button bg-brand-teal px-5 py-3 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#06676B] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-teal"
+            className={`rounded-button bg-brand-teal px-5 py-3 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#06676B] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-teal`}
           >
             Request Appointment
           </Link>
@@ -53,7 +56,7 @@ export function Navbar() {
         <details className="group relative md:hidden">
           <summary
             aria-label="Toggle navigation menu"
-            className="flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-lg border border-border text-brand-navy marker:hidden"
+            className={`flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-lg border border-border text-foreground marker:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-teal`}
           >
             <svg
               viewBox="0 0 24 24"
@@ -80,13 +83,13 @@ export function Navbar() {
 
           <nav
             aria-label="Mobile navigation"
-            className="absolute right-0 top-14 flex w-72 flex-col gap-1 rounded-xl border border-border bg-white p-4 shadow-xl"
+            className="absolute right-0 top-14 flex w-[min(18rem,calc(100vw-2rem))] flex-col gap-1 rounded-xl border border-border bg-surface p-4 shadow-xl"
           >
             {navigationLinks.map((link) => (
               <Link
                 key={link.label}
                 href={link.href}
-                className="rounded-lg px-4 py-3 text-sm font-medium text-muted transition-colors hover:bg-surface-secondary hover:text-brand-teal"
+                className={`rounded-lg px-4 py-3 text-sm font-medium text-muted transition-colors hover:bg-surface-secondary hover:text-brand-teal ${focusStyles}`}
               >
                 {link.label}
               </Link>
@@ -96,7 +99,7 @@ export function Navbar() {
 
             <Link
               href="/patient"
-              className="rounded-lg px-4 py-3 text-sm font-semibold text-brand-navy hover:bg-surface-secondary"
+              className={`rounded-lg px-4 py-3 text-sm font-semibold text-foreground hover:bg-surface-secondary ${focusStyles}`}
             >
               Patient Portal
             </Link>
