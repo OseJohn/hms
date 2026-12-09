@@ -3,20 +3,20 @@ import Link from "next/link";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-white">
-      <div className="container grid min-h-650px items-center gap-14 py-20 lg:grid-cols-2 lg:py-24">
+    <section className="relative overflow-hidden bg-background">
+      <div className="container grid min-h-162.5 items-center gap-14 py-20 lg:grid-cols-2 lg:py-24">
         {/* Hero content */}
         <div className="relative z-10">
           <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-brand-teal/20 bg-brand-teal/5 px-4 py-2">
             <span className="h-2 w-2 rounded-full bg-brand-teal" />
-            <span className="text-xs font-semibold uppercase tracking-wider text-brand-teal">
+            <span className="text-xs font-semibold uppercase tracking-wider text-accent-text">
               Compassion at the heart of care
             </span>
           </div>
 
-          <h1 className="max-w-2xl text-4xl font-bold leading-[1.15] tracking-tight text-brand-navy sm:text-5xl lg:text-6xl">
+          <h1 className="max-w-2xl text-4xl font-bold leading-[1.15] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
             Your Health Deserves
-            <span className="block text-brand-teal">
+            <span className="block text-accent-text">
               Exceptional Care.
             </span>
           </h1>
@@ -31,7 +31,7 @@ export function Hero() {
           <div className="mt-9 flex flex-col gap-4 sm:flex-row">
             <Link
               href="/#appointment"
-              className="inline-flex items-center justify-center rounded-button bg-brand-teal px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-brand-teal/20 transition-all hover:-translate-y-1 hover:bg-brand-navy"
+              className="inline-flex items-center justify-center rounded-button bg-brand-teal px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-brand-teal/20 transition-all hover:-translate-y-1 hover:bg-[#06676B] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-teal"
             >
               Request an Appointment
               <span className="ml-3" aria-hidden="true">
@@ -41,7 +41,7 @@ export function Hero() {
 
             <Link
               href="/#services"
-              className="inline-flex items-center justify-center rounded-button border border-border bg-white px-7 py-4 text-sm font-semibold text-brand-navy transition-colors hover:border-brand-teal hover:text-brand-teal"
+              className="inline-flex items-center justify-center rounded-button border border-border bg-surface px-7 py-4 text-sm font-semibold text-foreground transition-colors hover:border-brand-teal hover:text-accent-text focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-teal"
             >
               Explore Our Services
             </Link>
@@ -50,7 +50,7 @@ export function Hero() {
           {/* Trust information */}
           <div className="mt-12 flex flex-wrap gap-x-8 gap-y-5 border-t border-border pt-7">
             <div>
-              <p className="text-sm font-bold text-brand-navy">
+              <p className="text-sm font-bold text-foreground">
                 Patient-centred
               </p>
               <p className="mt-1 text-xs text-muted">
@@ -59,7 +59,7 @@ export function Hero() {
             </div>
 
             <div>
-              <p className="text-sm font-bold text-brand-navy">
+              <p className="text-sm font-bold text-foreground">
                 Seven Departments
               </p>
               <p className="mt-1 text-xs text-muted">
@@ -68,7 +68,7 @@ export function Hero() {
             </div>
 
             <div>
-              <p className="text-sm font-bold text-brand-navy">
+              <p className="text-sm font-bold text-foreground">
                 Compassionate Care
               </p>
               <p className="mt-1 text-xs text-muted">
@@ -78,11 +78,11 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Hero visual placeholder */}
+        {/* Hero visual */}
         <div className="relative mx-auto w-full max-w-xl">
           <div className="absolute -right-5 -top-5 h-40 w-40 rounded-full bg-brand-highlight/15 blur-3xl" />
 
-          <div className="relative flex aspect-4/4.5 items-center justify-center overflow-hidden rounded-[28px] bg-linear-to from-brand-navy via-[#18566A] to-brand-teal p-8 shadow-2xl shadow-brand-navy/15">
+          <div className="relative flex aspect-4/4.5 items-center justify-center overflow-hidden rounded-[28px] bg-linear-to-br from-brand-navy via-[#18566A] to-brand-teal p-8 shadow-2xl shadow-brand-navy/15">
             <div className="absolute -right-16 -top-16 h-64 w-64 rounded-full border border-white/10" />
             <div className="absolute -bottom-24 -left-16 h-72 w-72 rounded-full border border-white/10" />
 

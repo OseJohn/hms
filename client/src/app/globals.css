@@ -3,6 +3,7 @@
 /* Light theme: default design tokens */
 :root {
   color-scheme: light;
+  --gc-accent-text: #087E83;
 
   /* Brand */
   --gc-brand-navy: #123B52;
@@ -33,7 +34,7 @@
 
   /* Layout */
   --gc-container-width: 1200px;
-  --gc-page-padding: 24px;
+  --gc-page-padding: 18px;
 
   /* Radius */
   --gc-radius-control: 6px;
@@ -157,7 +158,6 @@ img {
 @media (max-width: 768px) {
   :root {
     --gc-page-padding: 18px;
-    --gc-accent-text: #087E83;
   }
 
   .container {

@@ -1,6 +1,7 @@
 
 import Link from "next/link";
 import { BrandLogo } from "@/components/shared/brand-logo";
+import { ThemeToggle } from "@/components/shared/theme-toggle";
 
 const navigationLinks = [
   { label: "Home", href: "/" },
@@ -9,9 +10,6 @@ const navigationLinks = [
   { label: "Our Doctors", href: "/#doctors" },
   { label: "Contact", href: "/#contact" },
 ];
-
-const focusStyles =
-  "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-teal";
 
 export function Navbar() {
   return (
@@ -28,7 +26,7 @@ export function Navbar() {
             <Link
               key={link.label}
               href={link.href}
-              className={`text-sm font-medium text-muted transition-colors hover:text-brand-teal ${focusStyles}`}
+              className="text-sm font-medium text-muted transition-colors hover:text-brand-teal focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-teal"
             >
               {link.label}
             </Link>
@@ -36,17 +34,19 @@ export function Navbar() {
         </nav>
 
         {/* Desktop actions */}
-        <div className="hidden items-center gap-6 md:flex">
+        <div className="hidden items-center gap-5 md:flex">
+          <ThemeToggle />
+
           <Link
             href="/patient"
-            className={`text-sm font-semibold text-foreground transition-colors hover:text-brand-teal ${focusStyles}`}
+            className="text-sm font-semibold text-foreground transition-colors hover:text-brand-teal focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-teal"
           >
             Patient Portal
           </Link>
 
           <Link
             href="/#appointment"
-            className={`rounded-button bg-brand-teal px-5 py-3 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#06676B] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-teal`}
+            className="rounded-button bg-brand-teal px-5 py-3 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#06676B] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-teal"
           >
             Request Appointment
           </Link>
@@ -56,7 +56,7 @@ export function Navbar() {
         <details className="group relative md:hidden">
           <summary
             aria-label="Toggle navigation menu"
-            className={`flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-lg border border-border text-foreground marker:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-teal`}
+            className="flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-lg border border-border text-foreground marker:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-teal"
           >
             <svg
               viewBox="0 0 24 24"
@@ -89,7 +89,7 @@ export function Navbar() {
               <Link
                 key={link.label}
                 href={link.href}
-                className={`rounded-lg px-4 py-3 text-sm font-medium text-muted transition-colors hover:bg-surface-secondary hover:text-brand-teal ${focusStyles}`}
+                className="rounded-lg px-4 py-3 text-sm font-medium text-muted transition-colors hover:bg-surface-secondary hover:text-brand-teal focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-teal"
               >
                 {link.label}
               </Link>
@@ -97,9 +97,14 @@ export function Navbar() {
 
             <div className="my-2 border-t border-border" />
 
+            {/* Mobile theme selector */}
+            <div className="px-4 py-2">
+              <ThemeToggle />
+            </div>
+
             <Link
               href="/patient"
-              className={`rounded-lg px-4 py-3 text-sm font-semibold text-foreground hover:bg-surface-secondary ${focusStyles}`}
+              className="rounded-lg px-4 py-3 text-sm font-semibold text-foreground hover:bg-surface-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-teal"
             >
               Patient Portal
             </Link>
