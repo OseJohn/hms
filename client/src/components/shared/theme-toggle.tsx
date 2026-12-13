@@ -10,7 +10,7 @@ const getServerSnapshot = () => false;
 const themes = [
   { value: "light", label: "Light" },
   { value: "dark", label: "Dark" },
-  { value: "system", label: "System" },
+  // { value: "system", label: "System" },
 ] as const;
 
 export function ThemeToggle() {

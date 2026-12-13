@@ -82,7 +82,7 @@ export function Hero() {
         <div className="relative mx-auto w-full max-w-xl">
           <div className="absolute -right-5 -top-5 h-40 w-40 rounded-full bg-brand-highlight/15 blur-3xl" />
 
-          <div className="relative flex aspect-4/4.5 items-center justify-center overflow-hidden rounded-[28px] bg-linear-to-br from-brand-navy via-[#18566A] to-brand-teal p-8 shadow-2xl shadow-brand-navy/15">
+          <div className="relative flex flex-col items-center overflow-hidden rounded-[28px] bg-linear-to-br from-brand-navy via-[#18566A] to-brand-teal px-6 pb-6 pt-10 shadow-2xl shadow-brand-navy/15 sm:aspect-4/4.5 sm:justify-center sm:p-8">
             <div className="absolute -right-16 -top-16 h-64 w-64 rounded-full border border-white/10" />
             <div className="absolute -bottom-24 -left-16 h-72 w-72 rounded-full border border-white/10" />
 
@@ -110,7 +110,7 @@ export function Hero() {
               </p>
             </div>
 
-            <div className="absolute bottom-6 left-6 right-6 rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur-lg">
+            <div className="relative mt-8 w-full rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur-lg sm:absolute sm:bottom-6 sm:left-6 sm:right-6 sm:mt-0 sm:w-auto">
               <p className="text-xs font-medium text-white/70">
                 Our commitment
               </p>

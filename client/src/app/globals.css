@@ -3,7 +3,7 @@
 /* Light theme: default design tokens */
 :root {
   color-scheme: light;
-  --gc-accent-text: #087E83;
+    --gc-accent-text: #06676B;
 
   /* Brand */
   --gc-brand-navy: #123B52;
@@ -19,6 +19,7 @@
   --gc-text-primary: #203746;
   --gc-text-secondary: #526572;
   --gc-text-muted: #64748B;
+    --gc-heading: #123B52;
 
   /* Borders */
   --gc-border: #DCE5E9;
@@ -55,6 +56,7 @@
   --gc-text-primary: #E6F0F3;
   --gc-text-secondary: #B0C0C9;
   --gc-text-muted: #9AADB8;
+   --gc-heading: #E6F0F3;
 
   --gc-border: #354954;
 
@@ -76,6 +78,7 @@
   --color-surface-secondary: var(--gc-surface-secondary);
 
   --color-foreground: var(--gc-text-primary);
+   --color-heading: var(--gc-heading);
   --color-muted: var(--gc-text-secondary);
   --color-border: var(--gc-border);
 
@@ -148,6 +151,7 @@ img {
     calc(100% - 48px),
     var(--gc-container-width)
   );
+  max-width: none; /* cancel Tailwind v4's built-in container caps */
   margin-inline: auto;
 }
 
