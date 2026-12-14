@@ -1,6 +1,7 @@
-
 import Link from "next/link";
+import { SectionLink } from "@/components/navigation/section-link";
 import { BrandLogo } from "@/components/shared/brand-logo";
+import { medicalServices } from "@/features/landing/data/services";
 
 const quickLinks = [
   { label: "Home", href: "/" },
@@ -8,21 +9,14 @@ const quickLinks = [
   { label: "Our Services", href: "/#services" },
   { label: "Our Doctors", href: "/#doctors" },
   { label: "Contact", href: "/#contact" },
-];
+] as const;
 
-const departments = [
-  "General Medicine",
-  "Obstetrics & Gynaecology",
-  "Paediatrics",
-  "Surgery",
-  "Laboratory Services",
-  "Radiology & Imaging",
-  "Emergency Care",
-];
+const footerLinkClass =
+  "rounded-sm text-sm text-white/70 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white";
 
 export function Footer() {
   return (
-    <footer className="bg-brand-navy text-white">
+    <footer className="border-t border-white/10 bg-brand-navy text-white">
       <div className="container py-16">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
           {/* Hospital identity */}
@@ -35,34 +29,34 @@ export function Footer() {
           </div>
 
           {/* Quick links */}
-          <div>
+          <nav aria-label="Footer">
             <h2 className="text-base font-semibold">Quick Links</h2>
 
             <ul className="mt-6 space-y-4">
               {quickLinks.map((link) => (
                 <li key={link.label}>
-                  <Link
-                    href={link.href}
-                    className="text-sm text-white/70 transition-colors hover:text-white"
-                  >
-                    {link.label}
-                  </Link>
+                  {link.href === "/" ? (
+                    <Link href={link.href} className={footerLinkClass}>
+                      {link.label}
+                    </Link>
+                  ) : (
+                    <SectionLink href={link.href} className={footerLinkClass}>
+                      {link.label}
+                    </SectionLink>
+                  )}
                 </li>
               ))}
             </ul>
-          </div>
+          </nav>
 
           {/* Departments */}
           <div>
             <h2 className="text-base font-semibold">Our Departments</h2>
 
             <ul className="mt-6 space-y-4">
-              {departments.map((department) => (
-                <li
-                  key={department}
-                  className="text-sm text-white/70"
-                >
-                  {department}
+              {medicalServices.map((service) => (
+                <li key={service.id} className="text-sm text-white/70">
+                  {service.name}
                 </li>
               ))}
             </ul>
@@ -84,13 +78,19 @@ export function Footer() {
                 <span className="mb-1 block font-medium text-white">
                   Patient Support
                 </span>
-                Contact information will be published when officially
-                established.
+                Send us an{" "}
+                <SectionLink
+                  href="/#appointment"
+                  className="rounded-sm text-white underline underline-offset-4 hover:decoration-brand-highlight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                >
+                  appointment enquiry
+                </SectionLink>{" "}
+                and our team will contact you.
               </p>
 
               <Link
                 href="/patient"
-                className="inline-block font-medium text-white underline underline-offset-4 hover:text-brand-highlight"
+                className="inline-block rounded-sm font-medium text-white underline underline-offset-4 hover:decoration-brand-highlight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
               >
                 Patient Portal
               </Link>
@@ -99,10 +99,22 @@ export function Footer() {
         </div>
 
         {/* Bottom section */}
-        <div className="mt-14 border-t border-white/15 pt-6">
-          <p className="text-center text-xs text-white/60">
-            © 2026 GraceCare Specialist Hospital.
-            All rights reserved.
+        <div className="mt-14 space-y-3 border-t border-white/15 pt-6 text-center">
+          <p className="mx-auto max-w-3xl text-xs leading-6 text-white/70 sm:text-sm">
+            GraceCare Specialist Hospital is a fictional hospital created for a
+            software development project. It does not provide medical care. In
+            an emergency, call{" "}
+            <a
+              href="tel:112"
+              className="rounded-sm font-semibold text-white underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+            >
+              112
+            </a>{" "}
+            or go to the nearest hospital.
+          </p>
+
+          <p className="text-xs text-white/60">
+            © 2026 GraceCare Specialist Hospital. All rights reserved.
           </p>
         </div>
       </div>

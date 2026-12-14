@@ -21,13 +21,14 @@ export function WhyGraceCare() {
             </h2>
 
             <p className="mt-5 text-base leading-8 text-muted">
-              GraceCare is a proposed hospital, so rather than make promises we
-              cannot yet show, we would like to explain how it is being planned.
+              Good healthcare is about more than treatment. It is also about
+              how clearly things are explained, how you are treated and whether
+              the people caring for you work together.
             </p>
 
             <p className="mt-4 text-base leading-8 text-muted">
-              These are the commitments shaping the way patients and their
-              families will be cared for.
+              We built GraceCare around those things. Here is what you can
+              expect when you come to us.
             </p>
           </div>
 

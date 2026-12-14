@@ -1,5 +1,5 @@
 
-import Link from "next/link";
+import { SectionLink } from "@/components/navigation/section-link";
 
 export function Hero() {
   return (
@@ -29,7 +29,7 @@ export function Hero() {
 
           {/* Actions */}
           <div className="mt-9 flex flex-col gap-4 sm:flex-row">
-            <Link
+            <SectionLink
               href="/#appointment"
               className="inline-flex items-center justify-center rounded-button bg-brand-teal px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-brand-teal/20 transition-all hover:-translate-y-1 hover:bg-[#06676B] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-teal"
             >
@@ -37,14 +37,14 @@ export function Hero() {
               <span className="ml-3" aria-hidden="true">
                 →
               </span>
-            </Link>
+            </SectionLink>
 
-            <Link
+            <SectionLink
               href="/#services"
               className="inline-flex items-center justify-center rounded-button border border-border bg-surface px-7 py-4 text-sm font-semibold text-foreground transition-colors hover:border-brand-teal hover:text-accent-text focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-teal"
             >
               Explore Our Services
-            </Link>
+            </SectionLink>
           </div>
 
           {/* Trust information */}

@@ -16,17 +16,16 @@ export function About() {
             </h2>
 
             <p className="mt-6 max-w-xl text-base leading-8 text-muted">
-              GraceCare Specialist Hospital is a proposed multi-specialty
-              healthcare institution focused on accessible, compassionate
-              and patient-centred care. Our vision is to create an environment
-              where patients feel respected, informed and supported throughout
-              their healthcare journey.
+              GraceCare Specialist Hospital is a multi-specialty hospital in
+              Uromi, Edo State, focused on accessible, compassionate and
+              patient-centred care. We want every patient to feel respected,
+              informed and supported throughout their healthcare journey.
             </p>
 
             <p className="mt-4 max-w-xl text-base leading-8 text-muted">
-              Through a multidisciplinary approach, we aim to bring different
-              areas of medical care together while maintaining a strong
-              commitment to professionalism, dignity and continuous improvement.
+              Through a multidisciplinary approach, we bring different areas of
+              medical care together while maintaining a strong commitment to
+              professionalism, dignity and continuous improvement.
             </p>
           </div>
 

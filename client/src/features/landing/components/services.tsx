@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { SectionLink } from "@/components/navigation/section-link";
 import { medicalServices } from "@/features/landing/data/services";
 
 export function Services() {
@@ -15,9 +15,8 @@ export function Services() {
           </h2>
 
           <p className="mt-5 text-base leading-8 text-muted">
-            GraceCare is being designed around multiple areas of healthcare,
-            with the aim of providing patients with coordinated and
-            patient-centred support.
+            GraceCare brings several areas of healthcare together under one
+            roof, so patients receive coordinated, patient-centred support.
           </p>
         </div>
 
@@ -42,14 +41,14 @@ export function Services() {
                 {service.description}
               </p>
 
-              <Link
+              <SectionLink
                 href="/#appointment"
                 className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-accent-text transition-colors hover:text-heading focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-text"
               >
                 Make an enquiry
                 <span className="sr-only"> about {service.name}</span>
                 <span aria-hidden="true">→</span>
-              </Link>
+              </SectionLink>
             </article>
           ))}
         </div>

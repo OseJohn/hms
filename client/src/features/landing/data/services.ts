@@ -9,42 +9,42 @@ export const medicalServices: MedicalService[] = [
     id: "general-medicine",
     name: "General Medicine",
     description:
-      "A planned department for general medical consultations, health assessments and ongoing patient care.",
+      "Consultations, health assessments and ongoing care for a wide range of medical conditions.",
   },
   {
     id: "obstetrics-gynaecology",
     name: "Obstetrics & Gynaecology",
     description:
-      "A planned department focused on women's health, reproductive healthcare and maternity-related services.",
+      "Care for women's health, including antenatal care, reproductive health and support through pregnancy and childbirth.",
   },
   {
     id: "paediatrics",
     name: "Paediatrics",
     description:
-      "A planned department dedicated to healthcare for infants, children and adolescents.",
+      "Healthcare for infants, children and adolescents, with attention to the needs of both the child and the family.",
   },
   {
     id: "surgery",
     name: "Surgery",
     description:
-      "A planned department responsible for surgical consultations, assessments and related care.",
+      "Surgical consultations, assessments, procedures and follow-up care, with support before and after treatment.",
   },
   {
     id: "laboratory-services",
     name: "Laboratory Services",
     description:
-      "A planned department supporting healthcare assessments through appropriate laboratory investigations.",
+      "Laboratory investigations that support accurate diagnosis and help guide treatment decisions.",
   },
   {
     id: "radiology-imaging",
     name: "Radiology & Imaging",
     description:
-      "A planned department focused on medical imaging and diagnostic support.",
+      "Medical imaging that helps clinicians diagnose conditions and plan care.",
   },
   {
     id: "emergency-care",
     name: "Emergency Care",
     description:
-      "A planned department intended to support the assessment and management of urgent medical needs.",
+      "Assessment and treatment for urgent medical needs, with prompt referral to the right department when further care is needed.",
   },
 ];

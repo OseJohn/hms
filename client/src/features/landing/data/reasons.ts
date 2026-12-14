@@ -7,26 +7,26 @@ export type GraceCareReason = {
 export const graceCareReasons: GraceCareReason[] = [
   {
     id: "seven-departments",
-    title: "Seven departments in one place",
+    title: "Seven departments under one roof",
     description:
-      "GraceCare is planned around seven departments, from general medicine and maternity care to laboratory, imaging and emergency services, so related care does not mean travelling between separate facilities.",
+      "From general medicine and maternity care to laboratory, imaging and emergency services, our departments work side by side, so related care does not mean travelling between separate facilities.",
   },
   {
     id: "connected-care",
     title: "Care that is connected",
     description:
-      "Departments are being planned to work from one hospital system, so the people caring for you can see what has already been done instead of starting again each time.",
+      "Our departments work from one hospital system, so the clinicians caring for you can see your history and test results instead of starting again at every visit.",
   },
   {
     id: "personal-enquiries",
     title: "A person, not a booking maze",
     description:
-      "When you send an appointment enquiry, a member of staff contacts you by your preferred method to arrange it with you.",
+      "Send an appointment enquiry and a member of our team will contact you by your preferred method to arrange a convenient time.",
   },
   {
     id: "privacy",
-    title: "Privacy from the first contact",
+    title: "Your privacy, from the first contact",
     description:
-      "Our enquiry form asks only for what we need to reach you. Medical details are discussed with clinical staff, not collected through a public website.",
+      "Our enquiry form asks only for what we need to reach you. Your medical details are discussed in confidence with our clinical staff, never collected through a public website.",
   },
 ];
