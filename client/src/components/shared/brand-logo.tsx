@@ -38,7 +38,7 @@ export function BrandLogo({ light = false }: BrandLogoProps) {
         </span>
 
         <span
-          className={`text-[10px] font-medium uppercase tracking-[0.16em] ${
+          className={`text-[11px] font-medium uppercase tracking-[0.16em] ${
             light ? "text-white/75" : "text-muted"
           }`}
         >
