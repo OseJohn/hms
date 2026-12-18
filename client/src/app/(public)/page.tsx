@@ -4,6 +4,7 @@ import { Services } from "@/features/landing/components/services";
 import { WhyGraceCare } from "@/features/landing/components/why-gracecare";
 import { MedicalTeam } from "@/features/landing/components/medical-team";
 import { Appointment } from "@/features/landing/components/appointment";
+import { Contact } from "@/features/landing/components/contact";
 
 export default function HomePage() {
   return (
@@ -14,6 +15,7 @@ export default function HomePage() {
       <WhyGraceCare />
       <MedicalTeam />
       <Appointment />
+      <Contact />
     </main>
   );
 }
