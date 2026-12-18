@@ -31,7 +31,7 @@ export function Hero() {
           <div className="mt-9 flex flex-col gap-4 sm:flex-row">
             <SectionLink
               href="/#appointment"
-              className="inline-flex items-center justify-center rounded-button bg-brand-teal px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-brand-teal/20 transition-all hover:-translate-y-1 hover:bg-[#06676B] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-teal"
+              className="inline-flex items-center justify-center rounded-button bg-brand-teal px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-brand-teal/20 transition-all hover:-translate-y-1 hover:bg-[#06676B] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-text"
             >
               Request an Appointment
               <span className="ml-3" aria-hidden="true">
@@ -41,7 +41,7 @@ export function Hero() {
 
             <SectionLink
               href="/#services"
-              className="inline-flex items-center justify-center rounded-button border border-border bg-surface px-7 py-4 text-sm font-semibold text-foreground transition-colors hover:border-brand-teal hover:text-accent-text focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-teal"
+              className="inline-flex items-center justify-center rounded-button border border-border bg-surface px-7 py-4 text-sm font-semibold text-foreground transition-colors hover:border-brand-teal hover:text-accent-text focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-text"
             >
               Explore Our Services
             </SectionLink>
