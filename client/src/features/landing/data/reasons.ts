@@ -13,7 +13,7 @@ export const graceCareReasons: GraceCareReason[] = [
   },
   {
     id: "connected-care",
-    title: "Care that is connected",
+    title: "Care that is connected.",
     description:
       "Our departments work from one hospital system, so the clinicians caring for you can see your history and test results instead of starting again at every visit.",
   },
