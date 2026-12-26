@@ -7,7 +7,7 @@ export type GraceCareReason = {
 export const graceCareReasons: GraceCareReason[] = [
   {
     id: "seven-departments",
-    title: "Seven departments under one roof",
+    title: "Seven departments under one roof.",
     description:
       "From general medicine and maternity care to laboratory, imaging and emergency services, our departments work side by side, so related care does not mean travelling between separate facilities.",
   },
